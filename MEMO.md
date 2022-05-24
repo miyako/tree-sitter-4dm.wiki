@@ -56,7 +56,4 @@ npm ERR!     at Function.executeUserEntryPoint [as runMain] (node:internal/modul
 npm ERR!     at node:internal/main/run_main_module:17:47
 npm ERR! 
 npm ERR! Node.js v17.2.0
-
-npm ERR! A complete log of this run can be found in:
-npm ERR!     /Users/miyako/.npm/_logs/2022-05-24T10_26_15_077Z-debug-0.log
 ```
